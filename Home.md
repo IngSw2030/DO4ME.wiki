@@ -9,7 +9,7 @@ Nuestro objetivo es facilitar la vida de nuestros clientes en el hogar, por medi
 * Director de bases de datos: Diego Bulla
 # Integrantes del Equipo
 ## Alex Barreto
-![Alex Barreto](https://github.com/IngSw2030/do4me/blob/master/Alex%20Barreto.jpg)
+![Alex Barreto](https://drive.google.com/file/d/1sb-7eRQ5s6lrxnANR_XPi-DU5mYN4rmX/view?usp=sharing)
 
 ***
 
