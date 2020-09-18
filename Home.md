@@ -36,6 +36,6 @@ Mi nombre es Gabriel Fernando Forero Ortiz tengo 22 años. Actualmente estoy est
 ***
 Soy Luisa Yurani Contreras Vergel, tengo 19 años, y curso octavo semestre de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Nací en Cúcuta, Norte de Santander, donde las personas son berracas y echadas para adelante. Hago parte del semillero en creación de Datos SEKIA,  elegí mi énfasis en Sistemas de Información y Gestión. Me apasionan los números y me gusta enseñar, por lo que soy profesora de matemáticas de niños de primaria y bachillerato, en clases particulares. En mis tiempos libres entreno baloncesto y hago parte del equipo de Ingeniería en la Universidad. Después de terminar con mi pregrado, haré la en especialización en gerencia de proyectos de tecnologías de la información. 
 ## Sebastián Roberts
-![Sebastian Roberts](https://github.com/IngSw2030/do4me/blob/master/Sebasti%C3%A1n%20Roberts.jpeg)
+![Sebastian Roberts](https://github.com/IngSw2030/DO4ME/blob/master/Images/Sebasti%C3%A1n%20Roberts.jpeg)
 ***
 Mi nombre es Sebastian Roberts Serrato, tengo 20 años, actualmente estoy en octavo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana, hago énfasis en Sistemas de Información y gestión. En mi tiempo libre estudio fundamentos teológicos y trabajo con una empresa dedicada a la venta de servidores y equipos corporativos. Me gusta leer acerca del espacio y las diferentes cosmovisiones. Mi autor favorito es el doctor Derek Prince
